@@ -1,0 +1,7 @@
+.diagram{margin:1.3em 0;border:1px solid var(--color-border);border-radius:12px;background:var(--color-stage);overflow:hidden;color:var(--color-text)}
+.diagram .tools{display:flex;align-items:center;flex-wrap:wrap;gap:4px;padding:7px;border-bottom:1px solid var(--color-border);background:var(--color-surface);font:12px var(--font-sans)}
+.tools b{margin:0 auto 0 6px;color:var(--mint)}.tools button{background:transparent;border:none;color:inherit;border-radius:6px;font:inherit;padding:6px;cursor:pointer;min-width:26px}.tools button:hover,.tools button.active{background:var(--wash);color:var(--mint)}
+.diagram .viewport{overflow:auto;max-height:70vh;overscroll-behavior-x:contain;cursor:grab;touch-action:pan-x pan-y;background-image:radial-gradient(var(--color-border) .7px,transparent .8px);background-size:16px 16px}
+.diagram .viewport:active{cursor:grabbing}.diagram .sheet{display:grid;place-items:center;padding:12px;min-height:130px;box-sizing:border-box;width:max-content;min-width:100%}.sheet img{display:block;max-width:none;pointer-events:none;user-select:none;-webkit-user-select:none}
+dialog.diagram[open]{display:flex;flex-direction:column;position:fixed;inset:0;margin:auto;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;border-radius:0}dialog.diagram .viewport{max-height:none;flex:1}dialog.diagram .sheet{min-height:100%}
+@media(max-width:420px){.diagram{margin-inline:-10px}.tools button{padding:5px}.tools b{display:none}.diagram .tools{justify-content:center}}
