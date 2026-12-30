@@ -1,5 +1,5 @@
 {
- "name":"md-reader","version":"0.3.0","icon":"assets/icon.svg","categories":["workflow"],"entries":"./entries.mjs",
+ "name":"md-reader","version":"0.3.1","icon":"assets/icon.svg","categories":["workflow"],"entries":"./entries.mjs",
  "displayName":{"en":"Markdown Reader","zh-CN":"Markdown 预览"},
  "description":{"en":"Preview Markdown beside your code with responsive, zoomable Mermaid diagrams.","zh-CN":"在代码旁预览 Markdown，支持自适应 Mermaid 图表、缩放和拖动。"},
  "about":{"en":"Read tables, code and local images without leaving the project. Toggle the outline or read at full width. Raw HTML and remote images stay disabled.","zh-CN":"在项目内阅读表格、代码和本地图片。一键切换满宽阅读和目录导航。默认不解析原始 HTML，不加载网络图片。"},

@@ -25,7 +25,7 @@ sequenceDiagram
  船长-->>玩家: 欢迎登船
 ```
 
-点击百分比恢复自动缩放。Mermaid runs locally (see mermaid-LICENSE).
+默认显示全图，自动比较横排、竖排和适用的折行布局。全图模式只缩小，不超过原始尺寸（100%）。缩放后点击百分比恢复全图。Mermaid runs locally (see mermaid-LICENSE).
 
 ## 阅读功能
 
@@ -38,5 +38,9 @@ sequenceDiagram
 ## Markdown Reader
 
 Search project files in the dock. Save to update the preview. Refresh after adding files. Raw HTML and remote images are disabled.
+
+复杂流程图和状态机支持自动布线。鼠标移到节点或箭头上可追踪相关路径。其他语法使用 Mermaid 原生布局。
+
+Dense diagrams use elkjs for automatic edge routing (see elk-LICENSE.md). Hover a node or connection to follow its path.
 
 Uses markdown-it (see markdown-it-LICENSE).
